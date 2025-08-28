@@ -1,5 +1,5 @@
 const API_URL = "https://api.thedogapi.com/v1";
-const API_KEY = "DEMO-API-KEY"; // replace with your Dog API key
+const API_KEY = "live_pQellNj2keLOlItgfemy9HtGFqARIocql8yTRRH7NH835JNyAxnxFwkxsIw5FMOH"; // replace with your Dog API key
 
 const dogContainer = document.getElementById("dogImages");
 const favContainer = document.getElementById("favDogs");
